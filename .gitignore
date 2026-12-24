@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+Icon?
+
+# Ableton analysis/cache files (regenerated automatically)
+*.asd
+Backup/
+
+# Plugin binaries and license keys — reinstall from vendor, never commit
+*.amxd
+*.keyfile
+*.vst3
+*.component
